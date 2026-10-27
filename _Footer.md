@@ -1,0 +1,1 @@
+[Download / 下载](https://github.com/WECLwhy/AstraCreate/releases/latest) · [Support / 反馈](https://github.com/WECLwhy/AstraCreate/blob/main/SUPPORT.md) · [Privacy / 隐私](https://github.com/WECLwhy/AstraCreate/blob/main/PRIVACY.md)
